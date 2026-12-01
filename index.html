@@ -206,9 +206,15 @@ footer a{color:var(--mute)}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{.bar,.slipwrap,.vault,footer a,.facts{display:none!important} body{background:#fff;color:#000} .panel,.box{box-shadow:none} .hero{padding:0 0 10px}.sub{color:#333}}
+
+/* phones: the bar hides "More free tools", so a slim strip above the page leads back to all tools (12-01) */
+.allt-strip{display:none}
+@media (max-width:680px){.allt-strip{display:flex;align-items:center;gap:6px;position:relative;z-index:60;padding:10px max(16px,env(safe-area-inset-left,0px));font-size:14px;font-weight:600;line-height:1.2;letter-spacing:normal;text-transform:none;color:inherit;text-decoration:none;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}}}}
+@media print{.allt-strip{display:none!important}}
 </style>
 </head>
 <body>
+<a class="allt-strip" href="https://jonathangeorgegatz.github.io/tools/">← All free tools</a>
 <header class="bar"><div class="wrap">
   <span class="rv hide-s" aria-hidden="true"></span>
   <span class="logo" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" fill="none" stroke="#d4ac55" stroke-width="5"/><circle cx="32" cy="32" r="6" fill="#d4ac55"/><path d="M32 10v10M32 44v10M10 32h10M44 32h10" stroke="#d4ac55" stroke-width="5" stroke-linecap="round"/></svg></span>
